@@ -71,4 +71,632 @@
     .nav-links {
       display: flex;
       gap: 1.25rem;
-      flex
+      flex-wrap: wrap;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 0.92rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .lang-btn {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.35rem 0.8rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s, border-color 0.2s;
+    }
+
+    .lang-btn:hover {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    /* Main Layout */
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+    }
+
+    /* Hero */
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2.5rem;
+      margin-bottom: 2.25rem;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+
+    .hero h1 {
+      font-size: clamp(1.9rem, 4vw, 2.5rem);
+      line-height: 1.2;
+      margin-bottom: 0.4rem;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-subtitle {
+      font-size: 1.1rem;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 1.1rem;
+    }
+
+    .hero-summary {
+      color: var(--muted);
+      max-width: 72ch;
+      margin-bottom: 1.5rem;
+    }
+
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.65rem 1.15rem;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.2s, border-color 0.2s, color 0.2s;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: #1e40af;
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 2.5rem;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      margin-bottom: 1.1rem;
+      padding-bottom: 0.45rem;
+      border-bottom: 2px solid var(--border);
+      letter-spacing: -0.01em;
+    }
+
+    /* Cards */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.4rem 1.6rem;
+      margin-bottom: 1rem;
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .card-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+
+    .card-date {
+      font-size: 0.88rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .card-org {
+      font-size: 0.95rem;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+    }
+
+    .card ul {
+      padding-left: 1.2rem;
+      color: var(--muted);
+    }
+
+    .card li {
+      margin-bottom: 0.45rem;
+    }
+
+    .card li strong {
+      color: var(--text);
+    }
+
+    /* Skills Grid */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+    }
+
+    .skill-group {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+    }
+
+    .skill-group h3 {
+      font-size: 0.95rem;
+      margin-bottom: 0.75rem;
+      color: var(--text);
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .tag {
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 0.3rem 0.65rem;
+      border-radius: 999px;
+    }
+
+    /* Simple list items (Honors & Research) */
+    .item-list {
+      list-style: none;
+      display: grid;
+      gap: 0.75rem;
+    }
+
+    .item-list li {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem 1.25rem;
+    }
+
+    .item-list a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .item-list a:hover {
+      text-decoration: underline;
+    }
+
+    .meta {
+      display: block;
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-top: 0.2rem;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 2rem 1.5rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 1.6rem;
+      }
+      .card {
+        padding: 1.15rem 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <a class="nav-brand" href="#">Omar Alexis Cruz Castillo</a>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="#experience" data-i18n="nav_experience">Experience</a></li>
+          <li><a href="#education" data-i18n="nav_education">Education</a></li>
+          <li><a href="#skills" data-i18n="nav_skills">Skills</a></li>
+          <li><a href="#research" data-i18n="nav_research">Research</a></li>
+          <li><a href="#honors" data-i18n="nav_honors">Honors</a></li>
+          <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+        </ul>
+        <button id="lang-toggle" class="lang-btn" type="button" aria-label="Switch language">ES</button>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero / Profile -->
+    <header class="hero">
+      <h1>Omar Alexis Cruz Castillo</h1>
+      <p class="hero-subtitle" data-i18n="hero_subtitle">B.S. in Mathematics | University Instructor</p>
+      <p class="hero-summary" data-i18n="hero_summary">
+        Mathematician and Ph.D. student in Mathematics at Purdue University with over three years of university-level teaching experience in Mexico and the United States, backed by a strong foundation in Python, Java, JavaScript, C, C#, R, AI coding agents, numerical analysis, and quantum computing. Focused on solving complex problems and clearly teaching advanced quantitative topics.
+      </p>
+      <div class="cta-group">
+        <a class="btn btn-primary" href="mailto:ocruzcas@purdue.edu" data-i18n="cta_email">Email Me</a>
+        <a class="btn btn-secondary" href="https://sites.google.com/view/omar-alexis-cruz-castillo/research" target="_blank" rel="noopener" data-i18n="cta_research">Research Page</a>
+        <a class="btn btn-secondary" href="https://arxiv.org/abs/2307.05863" target="_blank" rel="noopener" data-i18n="cta_arxiv">arXiv Preprint</a>
+      </div>
+    </header>
+
+    <!-- Teaching Experience -->
+    <section id="experience">
+      <h2 data-i18n="sec_experience">Teaching Experience</h2>
+
+      <article class="card">
+        <div class="card-header">
+          <span class="card-title" data-i18n="exp1_title">Graduate Teaching Assistant</span>
+          <span class="card-date" data-i18n="exp1_date">August 2024 – Present</span>
+        </div>
+        <div class="card-org" data-i18n="exp1_org">Purdue University — West Lafayette, IN, USA</div>
+        <ul>
+          <li data-i18n-html="exp1_b1"><strong>MA 26100 – Multivariable Calculus (Fall 2026):</strong> Led 3 hours of weekly recitations, designed and graded weekly quizzes, and graded midterm and final exams.</li>
+          <li data-i18n-html="exp1_b2"><strong>MA 26500 – Linear Algebra (Spring 2025 – Spring 2026):</strong> Graded graduate-level homework and exams, providing rigorous and timely feedback.</li>
+          <li data-i18n-html="exp1_b3"><strong>MA 16100 – Calculus I (Fall 2024):</strong> Taught classes, answered student questions, and provided academic support for undergraduates.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <span class="card-title" data-i18n="exp2_title">Teaching Assistant</span>
+          <span class="card-date" data-i18n="exp2_date">August 2021 – May 2022</span>
+        </div>
+        <div class="card-org" data-i18n="exp2_org">Department of Mathematics, University of Guanajuato — Guanajuato, Mexico</div>
+        <ul>
+          <li data-i18n-html="exp2_b1"><strong>Probability (January 2022 – May 2022):</strong> Taught weekly sessions, reviewed homework, and provided one-on-one tutoring.</li>
+          <li data-i18n-html="exp2_b2"><strong>Elements of Probability (August 2021 – December 2021):</strong> Taught probability fundamentals, reviewed assignments, and held weekly Q&amp;A sessions.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+      <h2 data-i18n="sec_education">Education</h2>
+
+      <article class="card">
+        <div class="card-header">
+          <span class="card-title" data-i18n="edu1_title">Doctor of Philosophy in Mathematics (Ph.D.)</span>
+          <span class="card-date" data-i18n="edu1_date">August 2024 – Present</span>
+        </div>
+        <div class="card-org" data-i18n="edu1_org">Purdue University — West Lafayette, IN, USA</div>
+        <ul>
+          <li data-i18n-html="edu1_gpa"><strong>Cumulative GPA:</strong> 3.80 / 4.0</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <span class="card-title" data-i18n="edu2_title">Bachelor of Science in Pure Mathematics</span>
+          <span class="card-date" data-i18n="edu2_date">August 2019 – December 2023</span>
+        </div>
+        <div class="card-org" data-i18n="edu2_org">University of Guanajuato / CIMAT — Guanajuato, Mexico</div>
+        <ul>
+          <li data-i18n-html="edu2_gpa"><strong>Cumulative GPA:</strong> 3.71 / 4.0</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Technical Skills & Languages -->
+    <section id="skills">
+      <h2 data-i18n="sec_skills">Technical Skills &amp; Languages</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3 data-i18n="skill_prog">Programming &amp; Databases</h3>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Java</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">C</span>
+            <span class="tag">C#</span>
+            <span class="tag">R</span>
+            <span class="tag">MySQL</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3 data-i18n="skill_ai">AI Tools &amp; Agents</h3>
+          <div class="tags">
+            <span class="tag">Claude Code</span>
+            <span class="tag">Codex</span>
+            <span class="tag">Google Antigravity</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3 data-i18n="skill_tools">Tools &amp; Systems</h3>
+          <div class="tags">
+            <span class="tag">GitHub</span>
+            <span class="tag">LaTeX</span>
+            <span class="tag">GNU/Linux</span>
+            <span class="tag">Windows</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3 data-i18n="skill_edu">Educational Platforms &amp; Office</h3>
+          <div class="tags">
+            <span class="tag">Microsoft Office</span>
+            <span class="tag">Google Classroom</span>
+            <span class="tag">Microsoft Teams</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3 data-i18n="skill_lang">Languages</h3>
+          <div class="tags">
+            <span class="tag" data-i18n="lang_es">Spanish (Native)</span>
+            <span class="tag" data-i18n="lang_en">English (Fluent)</span>
+            <span class="tag" data-i18n="lang_fr">French (Basic)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research & Talks -->
+    <section id="research">
+      <h2 data-i18n="sec_research">Research &amp; Talks</h2>
+      <ul class="item-list">
+        <li>
+          <strong data-i18n="res1_label">Research Paper (Preprint):</strong>
+          <em>Extending free actions of finite groups on non-orientable surfaces</em>
+          <span class="meta" data-i18n-html="res1_meta">
+            With Carlos Segovia and Gustavo Ortega —
+            <a href="https://arxiv.org/abs/2307.05863" target="_blank" rel="noopener">arXiv:2307.05863</a>
+          </span>
+        </li>
+        <li>
+          <strong data-i18n="talk_label">Talk:</strong> <em>Calculations for non-orientable Schur Multiplier</em>
+          <span class="meta" data-i18n="res2_meta">Workshop "Equivariant Bordisms and Applications", CMO, Oaxaca, Mexico — June 2023</span>
+        </li>
+        <li>
+          <strong data-i18n="talk_label">Talk:</strong> <em>G-principal bundles over surfaces, and an approach to the 3-dimensional case</em>
+          <span class="meta" data-i18n="res3_meta">Octava Escuela Oaxaqueña de Matemáticas, Oaxaca, Mexico — January 2023</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Honors & Scholarships -->
+    <section id="honors">
+      <h2 data-i18n="sec_honors">Honors &amp; Scholarships</h2>
+      <ul class="item-list">
+        <li>
+          <strong data-i18n="hon1_title">Researcher Assistant Scholarship (CONACYT)</strong>
+          <span class="meta">2022 – 2023</span>
+        </li>
+        <li>
+          <strong data-i18n="hon2_title">Excellence Scholarship (CIMAT / University of Guanajuato)</strong>
+          <span class="meta">2019 – 2022</span>
+        </li>
+        <li>
+          <strong data-i18n="hon3_title">Sports Scholarship (University of Guanajuato)</strong>
+          <span class="meta">2020</span>
+        </li>
+        <li>
+          <strong data-i18n="hon4_title">Bronze Medal — Mexican Mathematical Olympiad</strong>
+          <span class="meta">2018</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2 data-i18n="sec_contact">Contact</h2>
+      <div class="card">
+        <p style="color: var(--muted); margin-bottom: 0.75rem;" data-i18n="contact_intro">
+          Available for university teaching positions and software development opportunities.
+        </p>
+        <p>
+          <strong data-i18n="contact_email_label">Email:</strong>
+          <a href="mailto:ocruzcas@purdue.edu" style="color: var(--accent); text-decoration: none; font-weight: 600;">ocruzcas@purdue.edu</a>
+        </p>
+        <p>
+          <strong data-i18n="contact_research_label">Research:</strong>
+          <a href="https://sites.google.com/view/omar-alexis-cruz-castillo/research" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none; font-weight: 600;">sites.google.com/view/omar-alexis-cruz-castillo/research</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Omar Alexis Cruz Castillo · <a href="mailto:ocruzcas@purdue.edu">ocruzcas@purdue.edu</a>
+  </footer>
+
+  <script>
+    const translations = {
+      en: {
+        page_title: "Omar Alexis Cruz Castillo | Mathematician & University Instructor",
+        nav_experience: "Experience",
+        nav_education: "Education",
+        nav_skills: "Skills",
+        nav_research: "Research",
+        nav_honors: "Honors",
+        nav_contact: "Contact",
+        hero_subtitle: "B.S. in Mathematics | University Instructor",
+        hero_summary: "Mathematician and Ph.D. student in Mathematics at Purdue University with over three years of university-level teaching experience in Mexico and the United States, backed by a strong foundation in Python, Java, JavaScript, C, C#, R, AI coding agents, numerical analysis, and quantum computing. Focused on solving complex problems and clearly teaching advanced quantitative topics.",
+        cta_email: "Email Me",
+        cta_research: "Research Page",
+        cta_arxiv: "arXiv Preprint",
+        sec_experience: "Teaching Experience",
+        exp1_title: "Graduate Teaching Assistant",
+        exp1_date: "August 2024 – Present",
+        exp1_org: "Purdue University — West Lafayette, IN, USA",
+        exp1_b1: "<strong>MA 26100 – Multivariable Calculus (Fall 2026):</strong> Led 3 hours of weekly recitations, designed and graded weekly quizzes, and graded midterm and final exams.",
+        exp1_b2: "<strong>MA 26500 – Linear Algebra (Spring 2025 – Spring 2026):</strong> Graded graduate-level homework and exams, providing rigorous and timely feedback.",
+        exp1_b3: "<strong>MA 16100 – Calculus I (Fall 2024):</strong> Taught classes, answered student questions, and provided academic support for undergraduates.",
+        exp2_title: "Teaching Assistant",
+        exp2_date: "August 2021 – May 2022",
+        exp2_org: "Department of Mathematics, University of Guanajuato — Guanajuato, Mexico",
+        exp2_b1: "<strong>Probability (January 2022 – May 2022):</strong> Taught weekly sessions, reviewed homework, and provided one-on-one tutoring.",
+        exp2_b2: "<strong>Elements of Probability (August 2021 – December 2021):</strong> Taught probability fundamentals, reviewed assignments, and held weekly Q&amp;A sessions.",
+        sec_education: "Education",
+        edu1_title: "Doctor of Philosophy in Mathematics (Ph.D.)",
+        edu1_date: "August 2024 – Present",
+        edu1_org: "Purdue University — West Lafayette, IN, USA",
+        edu1_gpa: "<strong>Cumulative GPA:</strong> 3.80 / 4.0",
+        edu2_title: "Bachelor of Science in Pure Mathematics",
+        edu2_date: "August 2019 – December 2023",
+        edu2_org: "University of Guanajuato / CIMAT — Guanajuato, Mexico",
+        edu2_gpa: "<strong>Cumulative GPA:</strong> 3.71 / 4.0",
+        sec_skills: "Technical Skills & Languages",
+        skill_prog: "Programming & Databases",
+        skill_ai: "AI Tools & Agents",
+        skill_tools: "Tools & Systems",
+        skill_edu: "Educational Platforms & Office",
+        skill_lang: "Languages",
+        lang_es: "Spanish (Native)",
+        lang_en: "English (Fluent)",
+        lang_fr: "French (Basic)",
+        sec_research: "Research & Talks",
+        res1_label: "Research Paper (Preprint):",
+        res1_meta: 'With Carlos Segovia and Gustavo Ortega — <a href="https://arxiv.org/abs/2307.05863" target="_blank" rel="noopener">arXiv:2307.05863</a>',
+        talk_label: "Talk:",
+        res2_meta: 'Workshop "Equivariant Bordisms and Applications", CMO, Oaxaca, Mexico — June 2023',
+        res3_meta: "Octava Escuela Oaxaqueña de Matemáticas, Oaxaca, Mexico — January 2023",
+        sec_honors: "Honors & Scholarships",
+        hon1_title: "Researcher Assistant Scholarship (CONACYT)",
+        hon2_title: "Excellence Scholarship (CIMAT / University of Guanajuato)",
+        hon3_title: "Sports Scholarship (University of Guanajuato)",
+        hon4_title: "Bronze Medal — Mexican Mathematical Olympiad",
+        sec_contact: "Contact",
+        contact_intro: "Available for university teaching positions and software development opportunities.",
+        contact_email_label: "Email:",
+        contact_research_label: "Research:"
+      },
+      es: {
+        page_title: "Omar Alexis Cruz Castillo | Licenciado en Matemáticas y Docente Universitario",
+        nav_experience: "Experiencia",
+        nav_education: "Educación",
+        nav_skills: "Habilidades",
+        nav_research: "Investigación",
+        nav_honors: "Reconocimientos",
+        nav_contact: "Contacto",
+        hero_subtitle: "Licenciado en Matemáticas | Docente Universitario",
+        hero_summary: "Matemático y estudiante de doctorado en Purdue University con más de tres años de experiencia dando clases en México y Estados Unidos, con sólida formación en Python, Java, JavaScript, C, C#, R, agentes de programación con IA, análisis numérico y computación cuántica. Orientado a la resolución de problemas complejos y a la enseñanza clara de temas cuantitativos avanzados.",
+        cta_email: "Contactar por correo",
+        cta_research: "Sitio de Investigación",
+        cta_arxiv: "Preprint en arXiv",
+        sec_experience: "Experiencia Docente",
+        exp1_title: "Asistente de Enseñanza de Posgrado (Graduate Teaching Assistant)",
+        exp1_date: "Agosto 2024 – Presente",
+        exp1_org: "Purdue University — West Lafayette, IN, EE. UU.",
+        exp1_b1: "<strong>MA 26100 – Cálculo Multivariable (Otoño 2026):</strong> Impartición de 3 horas semanales de sesiones prácticas (recitaciones), diseño y calificación de evaluaciones semanales (<em>quizzes</em>), y calificación de exámenes parciales y finales.",
+        exp1_b2: "<strong>MA 26500 – Álgebra Lineal (Primavera 2025 – Primavera 2026):</strong> Evaluación y calificación de tareas y exámenes de nivel posgrado, brindando retroalimentación rigurosa y oportuna.",
+        exp1_b3: "<strong>MA 16100 – Cálculo I (Otoño 2024):</strong> Impartición de clases, resolución de dudas y acompañamiento académico a estudiantes de licenciatura.",
+        exp2_title: "Asistente de Enseñanza (Teaching Assistant)",
+        exp2_date: "Agosto 2021 – Mayo 2022",
+        exp2_org: "Departamento de Matemáticas, Universidad de Guanajuato — Guanajuato, México",
+        exp2_b1: "<strong>Probabilidad (Enero 2022 – Mayo 2022):</strong> Impartición de clases semanales, revisión de tareas y asesorías personalizadas.",
+        exp2_b2: "<strong>Elementos de Probabilidad (Agosto 2021 – Diciembre 2021):</strong> Enseñanza de fundamentos de probabilidad, revisión de tareas y resolución de dudas semanales.",
+        sec_education: "Formación Académica",
+        edu1_title: "Doctorado en Matemáticas (Ph.D. in Mathematics)",
+        edu1_date: "Agosto 2024 – Presente",
+        edu1_org: "Purdue University — West Lafayette, IN, EE. UU.",
+        edu1_gpa: "<strong>Promedio acumulado:</strong> 3.80 / 4.0",
+        edu2_title: "Licenciatura en Matemáticas Puras",
+        edu2_date: "Agosto 2019 – Diciembre 2023",
+        edu2_org: "Universidad de Guanajuato / CIMAT — Guanajuato, México",
+        edu2_gpa: "<strong>Promedio acumulado:</strong> 3.71 / 4.0",
+        sec_skills: "Habilidades Técnicas e Idiomas",
+        skill_prog: "Programación y Bases de Datos",
+        skill_ai: "Herramientas y Agentes de IA",
+        skill_tools: "Herramientas y Sistemas",
+        skill_edu: "Plataformas Educativas y Ofimática",
+        skill_lang: "Idiomas",
+        lang_es: "Español (Nativo)",
+        lang_en: "Inglés (Fluido)",
+        lang_fr: "Francés (Básico)",
+        sec_research: "Investigación y Ponencias",
+        res1_label: "Artículo de investigación (Preprint):",
+        res1_meta: 'En coautoría con Carlos Segovia y Gustavo Ortega — <a href="https://arxiv.org/abs/2307.05863" target="_blank" rel="noopener">arXiv:2307.05863</a>',
+        talk_label: "Ponencia:",
+        res2_meta: 'Taller "Equivariant Bordisms and Applications", CMO, Oaxaca, México — Junio 2023',
+        res3_meta: "Octava Escuela Oaxaqueña de Matemáticas, Oaxaca, México — Enero 2023",
+        sec_honors: "Premios, Becas y Reconocimientos",
+        hon1_title: "Beca de Asistente de Investigación (CONACYT)",
+        hon2_title: "Beca de Excelencia (CIMAT / Universidad de Guanajuato)",
+        hon3_title: "Beca Deportiva (Universidad de Guanajuato)",
+        hon4_title: "Medalla de Bronce — Olimpiada Mexicana de Matemáticas",
+        sec_contact: "Contacto",
+        contact_intro: "Disponible para oportunidades de docencia universitaria y desarrollo de software.",
+        contact_email_label: "Correo electrónico:",
+        contact_research_label: "Investigación:"
+      }
+    };
+
+    const toggleBtn = document.getElementById("lang-toggle");
+    let currentLang = localStorage.getItem("preferredLang") || "en";
+
+    function applyLanguage(lang) {
+      const dict = translations[lang];
+      document.documentElement.lang = lang;
+      document.title = dict.page_title;
+
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) el.textContent = dict[key];
+      });
+
+      document.querySelectorAll("[data-i18n-html]").forEach((el) => {
+        const key = el.getAttribute("data-i18n-html");
+        if (dict[key]) el.innerHTML = dict[key];
+      });
+
+      toggleBtn.textContent = lang === "en" ? "ES" : "EN";
+      localStorage.setItem("preferredLang", lang);
+    }
+
+    toggleBtn.addEventListener("click", () => {
+      currentLang = currentLang === "en" ? "es" : "en";
+      applyLanguage(currentLang);
+    });
+
+    applyLanguage(currentLang);
+  </script>
+
+</body>
+</html>
